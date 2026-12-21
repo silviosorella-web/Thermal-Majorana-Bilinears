@@ -1,0 +1,7 @@
+quantity,value
+critical sigma for fields,0.304580329244
+critical sigma for bilinears,0.257402335026
+field fixed settings critical beta*m at sigma=0.2,0.372419612931
+bilinear vacuum CHSH at sigma=0.02,2.82089890195
+field CHSH at sigma=0.2 and beta*m=1e-4,0.78338589189
+bilinear CHSH at sigma=0.2 and beta*m=1e-4,0.240231447993
